@@ -7,7 +7,7 @@ To be able to drive autonomously 2 robots Lego Mindstorms relying on its sensors
 2. Playing with:
 - motion controls
 - all type of sensors
-4. Lozalization models
+3. Lozalization models
 - First Kalman filter implementation
 - Line tracking 
 - Obstacle detections
