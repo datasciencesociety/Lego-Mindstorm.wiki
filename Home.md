@@ -18,5 +18,7 @@ To be able to drive autonomously 2 robots Lego Mindstorms relying on its sensors
 ## Learning materials
 
 1.Lego Mindstorms EV3 guide - https://www.nr.edu/csc200/labs-ev3/ev3-user-guide-EN.pdf
+
 2.Some guidence on using MicroPython with Visual Studio - https://le-www-live-s.legocdn.com/sc/media/files/ev3-micropython/ev3micropythonv100-71d3f28c59a1e766e92a59ff8500818e.pdf?la=en-us
+
 3.Python ev3dev Library - https://buildmedia.readthedocs.org/media/pdf/python-ev3dev/latest/python-ev3dev.pdf
