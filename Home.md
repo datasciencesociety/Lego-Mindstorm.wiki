@@ -26,3 +26,5 @@ https://www.ev3dev.org/docs/getting-started/
 3.Python ev3dev Library - https://buildmedia.readthedocs.org/media/pdf/python-ev3dev/latest/python-ev3dev.pdf
 
 4. Run Python - https://github.com/ev3dev/ev3dev-lang-python-demo
+
+5. Some Python scripts for EV3- http://www.clubengineer.org/cheat-sheets/python-for-ev3dev/
