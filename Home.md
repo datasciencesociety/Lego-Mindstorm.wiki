@@ -28,3 +28,5 @@ https://www.ev3dev.org/docs/getting-started/
 4. Run Python - https://github.com/ev3dev/ev3dev-lang-python-demo
 
 5. Some Python scripts for EV3- http://www.clubengineer.org/cheat-sheets/python-for-ev3dev/
+
+6. Ev3 sensors - http://docs.ev3dev.org/projects/lego-linux-drivers/en/ev3dev-stretch/sensor_data.html#lego-ev3-gyro
