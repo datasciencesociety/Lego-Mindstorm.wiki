@@ -18,6 +18,7 @@ https://www.ev3dev.org/docs/getting-started/
 - Synchronizaton of two robots    
 
 ## Learning materials
+0. kalman filters book - https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python?files=1
 
 1.Lego Mindstorms EV3 guide - https://www.nr.edu/csc200/labs-ev3/ev3-user-guide-EN.pdf
 
